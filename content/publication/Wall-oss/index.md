@@ -1,6 +1,6 @@
 
 ---
-title: "Igniting VLMs Toward the Embodied Space"
+title: "WALL-OSS: Igniting VLMs Toward the Embodied Space"
 
 
 date: "2025-09-15T00:00:00Z"
