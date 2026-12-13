@@ -12,6 +12,22 @@
   min-width: 0 !important;
 }
 
+.rh-version-links {
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.rh-version-links a {
+  color: inherit;
+  white-space: nowrap;
+}
+
+.rh-version-links a:hover,
+.rh-version-links a:focus-visible {
+  text-decoration: underline;
+}
+
 .article-style .rh-grid img,
 .home-section .rh-grid img,
 .universal-wrapper .rh-grid img,
@@ -36,6 +52,10 @@
 @media (max-width: 575px) {
   .rh-grid {
     flex-wrap: wrap !important;
+  }
+
+  .rh-grid .rh-card {
+    flex-basis: 100% !important;
   }
 }
 
