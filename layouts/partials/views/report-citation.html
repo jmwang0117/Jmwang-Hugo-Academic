@@ -1,0 +1,15 @@
+{{ $item := .item }}
+{{ if or $item.Params.report_author $item.Params.report_publication }}
+<div class="pub-list-item view-citation" style="margin-bottom: 1rem">
+  <i class="far fa-file-alt pub-icon" aria-hidden="true"></i>
+  <a href="{{ $item.RelPermalink }}">{{ $item.Title }}</a>
+  ({{ $item.Date.Format "2006" }}).
+  {{ $item.Params.publication | markdownify }}.
+  {{ partial "report-authors.html" $item }}
+  {{ if partial "functions/has_attachments" $item }}
+  <div class="btn-links">{{ partial "page_links" (dict "page" $item "is_list" 1) }}</div>
+  {{ end }}
+</div>
+{{ else }}
+{{ partial "views/citation.html" . }}
+{{ end }}

@@ -1,0 +1,10 @@
+{{ if and .IsSection (eq .Section "publication") }}
+<script>
+  const publicationGrid = document.getElementById('container-publications');
+  publicationGrid.addEventListener('toggle', function (event) {
+    if (event.target.classList.contains('report-authors')) {
+      window.Isotope?.data(publicationGrid)?.layout();
+    }
+  }, true);
+</script>
+{{ end }}

@@ -16,6 +16,7 @@ publishDate: "2025-09-15T00:00:00Z"
 publication_types: ["3"]
 
 # Publication name and optional abbreviated publication name.
+report_publication: /publication/Wall-oss/index.md
 publication: "arXiv preprint"
 publication_short: "arXiv"
 
@@ -23,7 +24,6 @@ abstract: "While foundation models show remarkable progress in language and visi
 
 # Summary. An optional shortened abstract.
 summary: >-
-  Andy Zhai, Brae Liu, Bruno Fang, Chalse Cai, Ellie Ma, Ethan Yin, Hao Wang, Hugo Zhou, <b style="color:#E08040">James Wang</b>, Lights Shi, Lucy Liang, Make Wang, Qian Wang, Roy Gan, Ryan Yu, Shalfun Li, Starrick Liu, Sylas Chen, Vincent Chen, Zach Xu </br>
   <b style="color:#3F51B5">Technical Report</b>
 
 

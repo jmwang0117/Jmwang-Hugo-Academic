@@ -36,13 +36,9 @@ authors:
   - Roy Gan
   - Hao Wang
   - Qian Wang
+report_author: James Wang
 publication: "Technical Report"
 summary: >-
-  Howard Lu, Shalfun Li, Porter Pan, Cris, Lumen, Cyril, Eric Hu, Lily Li, Maeve Zhang,
-  Rain Sun, Robert Wang, KZ Zheng, Viggo Chen, Tim Ding, Regsis Cheng, YJ Xiao, Kian,
-  Hai Lin, Alan Song, Elise Ma, Gody Li, Victor Yao, Yohann Tang, Ingrid Yu, Jason He,
-  <b style="color:#E08040">James Wang</b>, Ryan Yu, Ping Yang, Chris Pan, Vincent Chen,
-  Roy Gan, Hao Wang, Qian Wang<br>
   <b style="color:#3F51B5">Technical Report</b>
 abstract: >-
   X-Planner is a planning front end for long-horizon robot manipulation. Given a high-level instruction, synchronized camera views, and optional execution history, it predicts the next action-grounded event. Its two planning interfaces provide human-readable event states and compact latent representations for downstream robot policies.

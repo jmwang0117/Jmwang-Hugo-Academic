@@ -170,6 +170,26 @@
   line-height: 1.55;
 }
 
+.report-authors {
+  margin: 0.2em 0 0.35em;
+  font-size: 0.95em;
+}
+
+.report-authors > summary {
+  width: fit-content;
+  cursor: pointer;
+}
+
+.report-authors-toggle {
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+.report-authors-list {
+  margin: 0.2em 0 0.4em 1em;
+  line-height: 1.55;
+}
+
 .pub-year-links {
   display: flex;
   flex-wrap: wrap;

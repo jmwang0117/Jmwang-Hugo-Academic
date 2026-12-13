@@ -1,0 +1,21 @@
+{{- $report := . -}}
+{{- with .Params.report_publication -}}
+  {{- $report = site.GetPage . -}}
+{{- end -}}
+{{- if not (and $report $report.Params.report_author $report.Params.authors) -}}
+  {{- errorf "Missing technical report author information for %s" .File.Path -}}
+{{- else -}}
+{{- $author := $report.Params.report_author -}}
+<details class="report-authors">
+  <summary>
+    <strong>{{ $author }}</strong> · {{ if $report.Params.first_author }}First author{{ else }}Co-author{{ end }}
+    · <span class="report-authors-toggle">Full author list</span>
+  </summary>
+  <div class="report-authors-list">
+    {{- range $index, $name := $report.Params.authors -}}
+      {{- if $index }}, {{ end -}}
+      {{- if eq $name $author }}<strong>{{ $name }}</strong>{{ else }}{{ $name }}{{ end -}}
+    {{- end -}}
+  </div>
+</details>
+{{- end -}}

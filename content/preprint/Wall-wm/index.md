@@ -15,6 +15,7 @@ publishDate: "2026-05-29T00:00:00Z"
 publication_types: ["3"]
 
 # Publication name and optional abbreviated publication name.
+report_publication: /publication/Wall-wm/index.md
 publication: "Technical Report"
 publication_short: "Tech Report"
 
@@ -22,7 +23,6 @@ abstract: "WALL-WM is a World Action Model that shifts video-action learning fro
 
 # Summary. An optional shortened abstract.
 summary: >-
-  Shalfun Li*†, Victor Yao*, Charles Yang*, Truth Qu*, Regis Cheng*, Ryan Yu*, Howard Lu*, Vincent Chen*, Newton Von*, Yohann Tang, Maeve Zhang, Ellie Ma, Gody Li, Sage Yang, Lorien Shu, J.W. Gao, Ethan Chen, Colin Ye, Rain Sun, Elise Mon, PS Zhang, Neo Li, Lily Li, <b style="color:#E08040">James Wang</b>, Ping Yang, Chris Pan, Lucy Liang, Hang Su, Roy Gan, Hao Wang‡, Qian Wang </br>
   <b style="color:#3F51B5">Technical Report</b> </br>
   <b style="color:#3F51B5">ECCV 2026 Workshop - </b><b style="color:red">Best Paper Award</b>
 

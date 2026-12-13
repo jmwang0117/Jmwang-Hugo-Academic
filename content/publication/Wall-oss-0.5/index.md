@@ -15,6 +15,35 @@ publishDate: "2026-05-28T00:00:00Z"
 publication_types: ["3"]
 
 # Publication name and optional abbreviated publication name.
+report_author: James Wang
+authors:
+  - Ryan Yu*
+  - Pushi Zhang*
+  - Starrick Liu*
+  - Brae Liu*
+  - Miracle Kang*
+  - Shalfun Li*
+  - Lights Shi
+  - Ellie Ma
+  - Ping Yang
+  - Chris Pan
+  - Jerry Chen
+  - Dongxiu Liu
+  - Rain Sun
+  - Miles Guo
+  - Byron Zhang
+  - Hugo Zhou
+  - Zach Xu
+  - Vincent Chen
+  - Harrison Huang
+  - James Wang
+  - Dance Kuzi
+  - Andy Zhai
+  - Hang Su
+  - Roy Gan
+  - Lucy Liang†
+  - Hao Wang‡
+  - Qian Wang
 publication: "Technical Report"
 publication_short: "Tech Report"
 
@@ -22,7 +51,6 @@ abstract: "Large-scale Vision-Language-Action (VLA) pretraining is increasingly 
 
 # Summary. An optional shortened abstract.
 summary: >-
-  Ryan Yu*, Pushi Zhang*, Starrick Liu*, Brae Liu*, Miracle Kang*, Shalfun Li*, Lights Shi, Ellie Ma, Ping Yang, Chris Pan, Jerry Chen, Dongxiu Liu, Rain Sun, Miles Guo, Byron Zhang, Hugo Zhou, Zach Xu, Vincent Chen, Harrison Huang, <b style="color:#E08040">James Wang</b>, Dance Kuzi, Andy Zhai, Hang Su, Roy Gan, Lucy Liang†, Hao Wang‡, Qian Wang </br>
   <b style="color:#3F51B5">Technical Report</b>
 
 

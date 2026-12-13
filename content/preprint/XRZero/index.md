@@ -16,6 +16,7 @@ publishDate: "2026-04-16T00:00:00Z"
 publication_types: ["3"]
 
 # Publication name and optional abbreviated publication name.
+report_publication: /publication/XRZero/index.md
 publication: "arXiv preprint"
 publication_short: "arXiv"
 
@@ -23,7 +24,6 @@ abstract: "The acquisition of high-quality, action-aligned demonstration data re
 
 # Summary. An optional shortened abstract.
 summary: >-
-  <b style="color:#E08040">James Wang</b>, Primo Pu, Zephyr Fung, Alex Wang, Sam Wang, Bender Deng, Kevin Wang, Zivid Liu, Chris Pan, Panda Yang, Andy Zhai, Lucy Liang, Shalfun Li, Johnny Sun, Jacky Xu, Will Tian, Kai Yan, Kohler Ye, Scott Li, Qian Wang, Roy Gan, Hao Wang </br>
   <b style="color:#3F51B5">Technical Report</b>
 
 

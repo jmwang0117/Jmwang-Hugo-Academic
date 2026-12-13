@@ -1,5 +1,8 @@
 <li class="pub-year-item">
   <a class="pub-year-name" href="{{ .RelPermalink }}">{{ .Title }}</a>
+  {{ if .Params.report_author }}
+  {{ partial "report-authors.html" . }}
+  {{ end }}
   {{ with .Params.summary }}
   <div class="pub-year-meta">{{ . | markdownify }}</div>
   {{ end }}
