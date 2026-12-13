@@ -1,0 +1,49 @@
+---
+title: "XRZero-G1: Zero-Shot Whole-Body Loco-Manipulation from Robot-Free Data"
+date: "2026-11-30T00:00:00Z"
+homepage_pinned: true
+report_author: James Wang
+first_author: true
+authors:
+  - James Wang*
+  - Primo Pu*
+  - Twilight Tang*
+  - Morri Qu*
+  - Hansom Wu*
+  - Sephiroth Tan*
+  - Cosmo Chen*
+  - Will Tian*
+  - Asuka Zeng*
+  - Mount Zhang*
+  - Felix Yan*
+  - PS Zhang
+  - Ryan Yu
+  - Colin Cai
+  - Lily Li
+  - Charles Shen
+  - Chris Pan
+  - Jacky Xu
+  - Shihao Han
+  - Evan Yang
+  - Viggo Chen
+  - Tim Ding
+  - Frank Zhang
+  - Ethan Yin
+  - Liam Song
+  - Claire Zhao
+  - Shalfun Li
+  - Lian Ruan
+  - Howard Chen
+  - Vincent Chen
+  - Qian Wang
+  - Roy Gan†
+  - Hao Wang‡
+report_author_legend: "* Core contributors · † Project leader · ‡ Corresponding author"
+publication: "Open-source project"
+summary: >-
+  <b style="color:#3F51B5">Open-source project</b>
+abstract: >-
+  XRZero-G1 uses a head-mounted visual-inertial tracker and two handheld grippers to record human demonstrations of whole-body mobile manipulation. The demonstrations capture locomotion, height changes, and coordinated use of both hands. Policies adapted with these robot-free demonstrations can transfer to different robot platforms.
+tags: ["2026"]
+url_code: "https://github.com/X-Square-Robot/XRZero-G1"
+---

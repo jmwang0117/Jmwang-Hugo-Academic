@@ -8,14 +8,17 @@
 {{- $author := $report.Params.report_author -}}
 <details class="report-authors">
   <summary>
-    <strong>{{ $author }}</strong> · {{ if $report.Params.first_author }}First author{{ else }}Co-author{{ end }}
+    <strong class="report-author-name">{{ $author }}</strong> · {{ if $report.Params.first_author }}First author{{ else }}Co-author{{ end }}
     · <span class="report-authors-toggle">Full author list</span>
   </summary>
   <div class="report-authors-list">
     {{- range $index, $name := $report.Params.authors -}}
       {{- if $index }}, {{ end -}}
-      {{- if eq $name $author }}<strong>{{ $name }}</strong>{{ else }}{{ $name }}{{ end -}}
+      {{- if eq (trim $name "*†‡") $author }}<strong class="report-author-name">{{ $name }}</strong>{{ else }}{{ $name }}{{ end -}}
     {{- end -}}
   </div>
+  {{ with $report.Params.report_author_legend }}
+  <div class="report-authors-list">{{ . }}</div>
+  {{ end }}
 </details>
 {{- end -}}

@@ -4,15 +4,19 @@
 <div class="pub-year-block">
   <h3 class="pub-year-title">{{ .Key }}</h3>
   <ul class="pub-year-list">
+    {{ range where .Pages "Params.homepage_pinned" true }}
+      {{ partial "pub-year-item.html" . }}
+    {{ end }}
+    {{ $entries := where .Pages "Params.homepage_pinned" "ne" true }}
     {{ if eq .Key "2025" }}
-      {{ range where .Pages "Params.first_author" "ne" true }}
+      {{ range where $entries "Params.first_author" "ne" true }}
         {{ partial "pub-year-item.html" . }}
       {{ end }}
-      {{ range where .Pages "Params.first_author" true }}
+      {{ range where $entries "Params.first_author" true }}
         {{ partial "pub-year-item.html" . }}
       {{ end }}
     {{ else }}
-      {{ range .Pages }}
+      {{ range $entries }}
         {{ partial "pub-year-item.html" . }}
       {{ end }}
     {{ end }}
