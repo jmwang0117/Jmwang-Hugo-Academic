@@ -46,7 +46,7 @@ design:
   <a href="https://x2robot.com/pages/wm">WALL-WM</a> /
   <a href="https://huggingface.co/x-square-robot/wall-wm-2.0-robodojo" aria-label="WALL-WM 2.0 RoboDojo preview">WALL-WM 2.0</a>
 </div>
-<div style="color:#2563eb;font-size:16px;font-weight:700;margin-top:6px;">WALL-WM · ECCV 2026 Workshop · <span style="color:#e11d48;font-weight:800;">Best Paper Award</span></div>
+<div style="color:#2563eb;font-size:16px;font-weight:700;margin-top:6px;">Technical Report</div>
 </div>
 </div>
 </div>

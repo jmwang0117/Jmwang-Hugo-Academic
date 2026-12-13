@@ -6,7 +6,7 @@ title: Junming (James) Wang
 superuser: true
 
 # Role/position/tagline
-role: Technical Lead, XRZero
+role: Researcher
 
 # Organizations/Affiliations to show in About widget
 organizations:
@@ -77,7 +77,7 @@ email: ''
 # Highlight the author in author lists? (true/false)
 highlight_name: true
 ---
-I am the Technical Lead of the **XRZero** team at [X Square Robot](https://x2robot.com/), leading the development of the one-stop embodied data platform and the launch of the [QUANXTA Zero](https://x2robot.com/pages/quanxtazero) series.
+I am a researcher at [X Square Robot](https://x2robot.com/), focusing on robot-free data collection and learning for dexterous and whole-body robot manipulation.
 
 I hold an **MPhil degree** from the [University of Hong Kong](https://www.hku.hk/), where I conducted research under [Prof. Heming Cui](https://www.cs.hku.hk/index.php/people/academic-staff/heming), focusing on robot perception and motion planning. Previously, I graduated with a **BEng degree with First Class Honors** from Lanzhou Jiaotong University, where I was mentored by Prof. Jiuyuan Huo and received the prestigious **Tsung-Dao Lee Scholarship** — an honor awarded annually to **only one outstanding undergraduate**.
 
