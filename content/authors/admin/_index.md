@@ -16,14 +16,6 @@ organizations:
 # Short bio (displayed in user profile at end of posts)
 bio: My research interests focus on Embodied AI.
 
-# Interests to show in About widget
-interests:
-  - Embodied AI
-  - 3D Computer Vision
-  - SLAM & Point Cloud
-  - Edge Computing
-  - Artificial Intelligence
-
 # Education to show in About widget
 education:
   courses:

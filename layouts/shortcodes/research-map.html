@@ -1,0 +1,71 @@
+{{- $style := resources.Get "css/research-map.css" | fingerprint -}}
+{{- $script := resources.Get "js/research-map.js" | fingerprint -}}
+{{- $topics := .Page.Params.topics -}}
+{{- $labels := dict "pdf" "View paper" "code" "GitHub" "project" "View project" -}}
+{{- $years := slice -}}
+{{- $areas := slice -}}
+{{- range $topic := $topics -}}
+  {{- $papers := slice -}}
+  {{- range $topic.works -}}
+    {{- $title := .title -}}
+    {{- $year := .year -}}
+    {{- $url := .url -}}
+    {{- if .id -}}
+      {{- $pub := site.GetPage (printf "/publication/%s/index.md" .id) -}}
+      {{- $title = $pub.Title -}}
+      {{- $year = $pub.Date.Year -}}
+      {{- $url = index $pub.Params (printf "url_%s" .link) -}}
+    {{- end -}}
+    {{- if not (and $title $year $url) -}}
+      {{- errorf "Missing publication details in research map for %s" .name -}}
+    {{- end -}}
+    {{- $years = $years | append $year -}}
+    {{- $papers = $papers | append (dict "title" $title "year" $year "url" $url "name" .name "venue" .venue "label" (index $labels .link)) -}}
+  {{- end -}}
+  {{- $areas = $areas | append (dict "topic" $topic "papers" $papers) -}}
+{{- end -}}
+{{- $years = sort $years -}}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}">
+<section id="jw-atlas" aria-labelledby="research-heading">
+  <div class="atlas">
+    <div class="mast">
+      <div>
+        <h2 id="research-heading">Research Interests</h2>
+        <p class="caption">{{ len $years }} publications &amp; reports · {{ index $years 0 }}–{{ index $years (sub (len $years) 1) }}</p>
+      </div>
+      <button class="tour" type="button" hidden><i class="fas fa-play" aria-hidden="true"></i><span>Play tour</span></button>
+    </div>
+    <div class="map">
+      <div class="figure">
+        <img alt="Concept rendering of a humanoid examining an orange cube in its articulated hand"
+             width="1024" height="1536" loading="lazy" decoding="async" src="{{ "media/research-humanoid.jpg" | relURL }}">
+      </div>
+      <canvas class="routes" aria-hidden="true"></canvas>
+      <div class="mobile-areas" role="group" aria-label="Research areas">
+        {{ range $topics }}<button type="button">{{ .short }}</button>{{ end }}
+      </div>
+      {{ range $i, $wing := slice (first 3 $areas) (after 3 $areas) }}
+        <div class="wing {{ if eq $i 0 }}west{{ else }}east{{ end }}">
+          {{ range $wing }}
+            <section class="topic" data-point="{{ delimit .topic.point "," }}">
+              <h3><button type="button">{{ .topic.name }}</button></h3>
+              {{ range .papers }}
+                <a class="paper" href="{{ .url }}" target="_blank" rel="noopener noreferrer"
+                   data-title="{{ .title }}" data-venue="{{ .venue }}" data-label="{{ .label }}"
+                   aria-label="{{ .title }}, {{ .year }}"><span>{{ .name }}</span><time>{{ .year }}</time></a>
+              {{ end }}
+            </section>
+          {{ end }}
+        </div>
+      {{ end }}
+    </div>
+    <div class="readout" aria-live="polite" aria-atomic="true" hidden>
+      <div>
+        <p class="source"></p>
+        <p class="title"></p>
+      </div>
+      <a class="destination" target="_blank" rel="noopener noreferrer"><span></span><i class="fas fa-external-link-alt" aria-hidden="true"></i></a>
+    </div>
+  </div>
+</section>
+<script defer src="{{ $script.RelPermalink }}"></script>

@@ -1,5 +1,11 @@
 // Wowchemy auto-imports this file.
 
+// Education occupies the full biography column when Interests is a separate section.
+#about .row > .col-md-7:only-child {
+  flex: 0 0 100%;
+  max-width: 100%;
+}
+
 #preprints .section-heading h1 {
   font-size: clamp(1.25rem, 6vw, 2.25rem);
   white-space: nowrap;
