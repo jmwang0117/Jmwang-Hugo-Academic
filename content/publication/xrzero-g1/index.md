@@ -39,9 +39,10 @@ authors:
   - Roy Gan†
   - Hao Wang‡
 report_author_legend: "* Core contributors · † Project leader · ‡ Corresponding author"
-publication: "Open-source project"
+publication_types: ["4"]
+publication: "Technical Report"
 summary: >-
-  <b style="color:#3F51B5">Open-source project</b>
+  <b style="color:#3F51B5">Technical Report</b>
 abstract: >-
   XRZero-G1 uses a head-mounted visual-inertial tracker and two handheld grippers to record human demonstrations of whole-body mobile manipulation. The demonstrations capture locomotion, height changes, and coordinated use of both hands. Policies adapted with these robot-free demonstrations can transfer to different robot platforms.
 tags: ["2026"]
