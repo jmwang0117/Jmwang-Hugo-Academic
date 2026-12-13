@@ -1,6 +1,7 @@
 ---
 title: "WALL-OSS-1.0: Understand More, Act Better"
 date: "2026-11-23T00:00:00Z"
+homepage_order: 3
 authors:
   - Ryan Yu
   - PS Zhang

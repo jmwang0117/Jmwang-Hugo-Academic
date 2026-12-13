@@ -21,15 +21,19 @@ design:
 </div>
 </div>
 <div class="col-md-4 rh-card" style="flex:1;min-width:0;border:1px solid rgba(120,150,180,.22);border-radius:10px;overflow:hidden;text-align:center;">
-<a href="https://x2robot.com/oss" style="text-decoration:none;color:inherit;display:block;">
+<a href="https://x2robot.com/oss" aria-label="WALL-OSS project" style="display:block;">
 <div style="width:100%;height:280px;display:flex;align-items:center;justify-content:center;overflow:hidden;">
 <img src="/media/highlights/wall-oss.jpg" alt="" width="640" height="280" style="width:100% !important;height:280px !important;max-width:100% !important;max-height:280px !important;object-fit:contain !important;margin:0 !important;">
 </div>
+</a>
 <div style="padding:14px 12px 16px;">
-<div style="font-weight:800;font-size:22px;line-height:1.25;">WALL-OSS / WALL-OSS-0.5</div>
+<div class="rh-version-links">
+  <a href="https://x2robot.com/oss">WALL-OSS</a> /
+  <a href="{{< relref "/publication/Wall-oss-0.5/index.md" >}}">WALL-OSS-0.5</a> /
+  <a href="https://x2robot.com/blogs/wall-oss-1-en/">WALL-OSS-1.0</a>
+</div>
 <div style="color:#2563eb;font-size:16px;font-weight:700;margin-top:6px;">Technical Report</div>
 </div>
-</a>
 </div>
 <div class="col-md-4 rh-card" style="flex:1;min-width:0;border:1px solid rgba(120,150,180,.22);border-radius:10px;overflow:hidden;text-align:center;">
 <a href="https://x2robot.com/pages/wm" aria-label="WALL-WM project" style="display:block;">

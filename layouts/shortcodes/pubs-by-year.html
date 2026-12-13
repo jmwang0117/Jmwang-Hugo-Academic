@@ -4,10 +4,11 @@
 <div class="pub-year-block">
   <h3 class="pub-year-title">{{ .Key }}</h3>
   <ul class="pub-year-list">
-    {{ range where .Pages "Params.homepage_pinned" true }}
+    {{ $ordered := where .Pages "Params.homepage_order" "gt" 0 }}
+    {{ range sort $ordered "Params.homepage_order" }}
       {{ partial "pub-year-item.html" . }}
     {{ end }}
-    {{ $entries := where .Pages "Params.homepage_pinned" "ne" true }}
+    {{ $entries := complement $ordered .Pages }}
     {{ if eq .Key "2025" }}
       {{ range where $entries "Params.first_author" "ne" true }}
         {{ partial "pub-year-item.html" . }}

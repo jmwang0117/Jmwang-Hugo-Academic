@@ -18,7 +18,7 @@ publication_types: ["3"]
 # Publication name and optional abbreviated publication name.
 report_author: James Wang
 first_author: true
-homepage_pinned: true
+homepage_order: 2
 authors:
   - James Wang
   - Primo Pu

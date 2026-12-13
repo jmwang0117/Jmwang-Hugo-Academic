@@ -3,6 +3,7 @@
 title: "WALL-OSS-0.5: Pretrain Once, Act Anywhere"
 
 date: "2026-05-28T00:00:00Z"
+homepage_order: 4
 doi: ""
 
 # Schedule page publish date (NOT publication's date).

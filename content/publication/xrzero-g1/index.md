@@ -1,7 +1,7 @@
 ---
 title: "XRZero-G1: Zero-Shot Whole-Body Loco-Manipulation from Robot-Free Data"
 date: "2026-11-30T00:00:00Z"
-homepage_pinned: true
+homepage_order: 1
 report_author: James Wang
 first_author: true
 authors:
