@@ -1,5 +1,10 @@
 // Wowchemy auto-imports this file.
 
+#preprints .section-heading h1 {
+  font-size: clamp(1.25rem, 6vw, 2.25rem);
+  white-space: nowrap;
+}
+
 .rh-grid {
   display: flex !important;
   flex-wrap: nowrap !important;

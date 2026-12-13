@@ -82,17 +82,3 @@ I am the Technical Lead of the **XRZero** team at [X Square Robot](https://x2rob
 I hold an **MPhil degree** from the [University of Hong Kong](https://www.hku.hk/), where I conducted research under [Prof. Heming Cui](https://www.cs.hku.hk/index.php/people/academic-staff/heming), focusing on robot perception and motion planning. Previously, I graduated with a **BEng degree with First Class Honors** from Lanzhou Jiaotong University, where I was mentored by Prof. Jiuyuan Huo and received the prestigious **Tsung-Dao Lee Scholarship** — an honor awarded annually to **only one outstanding undergraduate**.
 
 I am an active member of [AnySyn3D](https://anysyn3d.github.io/index.html), collaborating closely with [Prof. Xiaoxiao Long](https://www.xxlong.site/) on advanced 3D research. My industry experience includes research internships at [Horizon Robotics](https://en.horizon.cc/) under [Dr. Wei Yin](https://scholar.google.com/citations?user=ZIf_rtcAAAAJ&hl=en), and at the [Chinese Academy of Sciences (CASIA)](http://english.ia.cas.cn/).
-
-{{% callout note %}}
-
-
-<ul style="font-size: 19px;font-family: 'Consolas', sans-serif;">
-    <li>
-        <strong style="color: red;">Hiring! Contact For Referrals.</strong>
-    </li>
-    <li>
-        <strong>Open To Collaborations & New Projects.</strong>
-    </li>
-</ul>
-
-
