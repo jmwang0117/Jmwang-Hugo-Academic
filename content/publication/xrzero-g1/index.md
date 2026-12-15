@@ -10,6 +10,7 @@ authors:
   - Twilight Tang*
   - Morri Qu*
   - Hansom Wu*
+  - Colin Cai*
   - Sephiroth Tan*
   - Cosmo Chen*
   - Will Tian*
@@ -18,13 +19,13 @@ authors:
   - Felix Yan*
   - PS Zhang
   - Ryan Yu
-  - Colin Cai
   - Lily Li
   - Charles Shen
   - Chris Pan
   - Jacky Xu
   - Shihao Han
   - Evan Yang
+  - Wingmun Fung
   - Viggo Chen
   - Tim Ding
   - Frank Zhang
