@@ -1,5 +1,5 @@
 ---
-title: "XRZero-G1: Zero-Shot Whole-Body Loco-Manipulation from Robot-Free Data"
+title: "XRZero-G1: Cross-Embodiment Whole-Body Loco-Manipulation from Robot-Free Data"
 date: "2026-11-30T00:00:00Z"
 homepage_order: 1
 report_author: James Wang
@@ -47,4 +47,5 @@ abstract: >-
   XRZero-G1 uses a head-mounted visual-inertial tracker and two handheld grippers to record human demonstrations of whole-body mobile manipulation. The demonstrations capture locomotion, height changes, and coordinated use of both hands. Policies adapted with these robot-free demonstrations can transfer to different robot platforms.
 tags: ["2026"]
 url_code: "https://github.com/X-Square-Robot/XRZero-G1"
+url_dataset: "https://huggingface.co/datasets/x-square-robot/XRZero-G1-Data-Preview-100h"
 ---
