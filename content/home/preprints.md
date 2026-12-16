@@ -15,7 +15,7 @@ design:
 <div style="padding:14px 12px 16px;">
 <div class="rh-version-links">
   <a href="https://x2robot.com/x2go">XRZero-G0</a> /
-  <a href="https://github.com/X-Square-Robot/XRZero-G1">XRZero-G1</a>
+  <a href="https://x2robot.com/en/pages/xrzero-g1">XRZero-G1</a>
 </div>
 <div style="color:#2563eb;font-size:16px;font-weight:700;margin-top:6px;">Technical Report</div>
 </div>

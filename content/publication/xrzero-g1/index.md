@@ -47,6 +47,7 @@ summary: >-
 abstract: >-
   XRZero-G1 uses a head-mounted visual-inertial tracker and two handheld grippers to record human demonstrations of whole-body mobile manipulation. The demonstrations capture locomotion, height changes, and coordinated use of both hands. Policies adapted with these robot-free demonstrations can transfer to different robot platforms.
 tags: ["2026"]
+url_project: "https://x2robot.com/en/pages/xrzero-g1"
 url_code: "https://github.com/X-Square-Robot/XRZero-G1"
 url_dataset: "https://huggingface.co/datasets/x-square-robot/XRZero-G1-Data-Preview-100h"
 ---
