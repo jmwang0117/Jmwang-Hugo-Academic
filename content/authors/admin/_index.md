@@ -69,9 +69,7 @@ email: ''
 # Highlight the author in author lists? (true/false)
 highlight_name: true
 ---
-I am a researcher on the **XRZero** team at [X Square Robot](https://x2robot.com/). I study how robots with different bodies can learn **dexterous and whole-body manipulation** from human demonstrations.
-
-I helped develop [QUANXTA Zero](https://x2robot.com/en/pages/quanxtazero), a family of portable systems for **robot-free data collection**. We capture how people walk, reach, and coordinate both hands as they perform everyday tasks. In [XRZero-G1](https://x2robot.com/en/pages/xrzero-g1), we used only human demonstrations for task-specific post-training and evaluated the resulting policies on **18 real-world tasks across three robot platforms**.
+I am a researcher at [X Square Robot](https://x2robot.com/), where I lead **XRZero** (featured in [XRZero-G0](https://github.com/X-Square-Robot/XRZero-G0) and [XRZero-G1](https://x2robot.com/en/pages/xrzero-g1)), studying how different robot embodiments learn **dexterous and whole-body manipulation** directly from human demonstrations.
 
 I hold an **MPhil degree** from the [University of Hong Kong](https://www.hku.hk/), where I conducted research under [Prof. Heming Cui](https://www.cs.hku.hk/index.php/people/academic-staff/heming), focusing on robot perception and motion planning. Previously, I graduated with a **BEng degree with First Class Honors** from Lanzhou Jiaotong University, where I was mentored by Prof. Jiuyuan Huo and received the prestigious **Tsung-Dao Lee Scholarship** — an honor awarded annually to **only one outstanding undergraduate**.
 

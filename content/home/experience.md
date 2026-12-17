@@ -30,7 +30,7 @@ experience:
     date_start: '2024-09-01'
     date_end: ''
     description: |
-      - Technical Lead, XRZero (Aug 2025 – Present): lead the XRZero team on a one-stop embodied data platform and the QUANXTA Zero series
+      - Technical Lead, XRZero (Aug 2025 – Present): develop the embodied data platform and the [QUANXTA Zero](https://x2robot.com/en/pages/quanxtazero) series
       - Research Engineer (Sep 2024 – Jul 2025): develop VLA models for embodied AI; core contributor to WALL-OSS
 
   - title: Research Intern
