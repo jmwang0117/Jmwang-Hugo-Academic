@@ -14,7 +14,7 @@ design:
     <li>[2026/05/30] 🎉🎉 <a href="https://huggingface.co/datasets/x-square-robot/XRZero-G0-3K">XRZero-G0-3K</a> is open-sourced on Hugging-Face!</li>
     <li>[2026/05/29] 👉👉 Our team released <a href="https://x2robot.com/pages/wm">Wall-WM</a>!</li>
     <li>[2026/05/28] 👉👉 Our team released <a href="https://x2robot.com/oss">Wall-OSS-0.5</a>!</li>
-    <li>[2026/04/14] 👉👉 Our team released <a href="https://x2robot.com/x2go">XRZero-G0</a>!</li>
+    <li>[2026/04/14] 👉👉 Our team released <a href="https://x2robot.com/en/x2go">XRZero-G0</a>!</li>
     <li>[2025/12/18] 🎉🎉 One paper accepted to AAAI 2026!</li>
     <li>[2025/09/08] 👉👉 Our team has open-sourced <a href="https://arxiv.org/abs/2509.11766">WALL-OSS</a>!</li>
     <li>[2025/06/16] 🎉🎉 One paper accepted to IROS 2025!</li>

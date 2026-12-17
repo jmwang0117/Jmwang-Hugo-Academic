@@ -35,9 +35,9 @@ featured: false
 
 links:
 
-url_project: 'https://github.com/X-Square-Robot/XRZero-G0'
+url_project: 'https://x2robot.com/en/x2go'
 url_pdf: 'https://arxiv.org/pdf/2604.13001'
-#url_code: 'https://github.com/jmwang0117/OccRWKV'
+url_code: 'https://github.com/X-Square-Robot/XRZero-G0'
 #url_video: 'https://www.youtube.com/watch?v=8-8XW6ufnZo'
 
 #url_dataset: '#'

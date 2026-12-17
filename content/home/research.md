@@ -19,7 +19,7 @@ topics:
     point: [0.195, 0.202]
     works:
       - {id: xrzero-g1, name: XRZero-G1, venue: Technical Report, link: project}
-      - {id: XRZero, name: XRZero-G0, venue: Technical Report, link: pdf}
+      - {id: XRZero, name: XRZero-G0, venue: Technical Report, link: project}
   - name: Navigation
     short: Navigation
     point: [0.330, 0.843]

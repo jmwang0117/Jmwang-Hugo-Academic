@@ -60,7 +60,7 @@ featured: true
 
 links:
 
-url_project: 'https://x2robot.com/x2go'
+url_project: 'https://x2robot.com/en/x2go'
 url_pdf: 'https://arxiv.org/pdf/2604.13001'
 url_code: 'https://github.com/X-Square-Robot/XRZero-G0'
 
