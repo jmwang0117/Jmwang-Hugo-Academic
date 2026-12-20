@@ -7,6 +7,7 @@ design:
 ---
 <div style="overflow-y: auto; max-height:300px; ">
   <ul>
+    <li>[2026/12/14] 🎉🎉 Our team released <a href="https://x2robot.com/en/pages/xrzero-g1">XRZero-G1</a> and open-sourced the <a href="https://github.com/X-Square-Robot/XRZero-G1">code</a> and a <a href="https://huggingface.co/datasets/x-square-robot/XRZero-G1-Data-Preview-100h">100-hour dataset preview</a>!</li>
     <li>[2026/11/23] 👉👉 Our team released <a href="https://x2robot.com/blogs/wall-oss-1-en/">WALL-OSS-1.0</a>!</li>
     <li>[2026/09/21] 🎉🎉 <a href="https://arxiv.org/abs/2609.25187">X-Planner</a> is now on arXiv!</li>
     <li>[2026/09/16] 👉👉 Our team released the <a href="https://huggingface.co/x-square-robot/X-Planner-9B-0916">X-Planner model</a> and <a href="https://huggingface.co/datasets/x-square-robot/xplanner-benchmark">benchmark</a>!</li>
